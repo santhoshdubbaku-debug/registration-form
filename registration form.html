@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <style>
+        textarea{
+            width: 80%;
+            max-width: 400px;
+            height: 100px;
+        }
+        body{
+            background-color: burlywood;
+        }
+        h1{
+            text-align: center;
+            color: blue;
+        }
+        .a{
+            background-color: aquamarine;
+            border-radius: 5px;
+        }
+        input:focus{
+            outline: 2px solid blue;
+        }
+        button{
+            padding: 10px;
+            width: 100px;
+            text-align: center;
+            border-radius: 10px;
+            background-color: blue;
+            color: white;
+            margin-left: 200px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Registration Form</h1>
+    <p>Pleace fill the Form</p>
+    <form action="https://formsubmit.co/santhoshdubbaku@gmail.com" method="POST">
+        <label for="name"><strong>Name:</strong></label>
+        <input type="text" name="Name" placeholder="Enter your name.." required class="a">
+        <br><br>
+        <label for="password"><strong>Password:</strong></label>
+        <input type="password" name="Password" placeholder="Enter Password" required class="a">
+        <br><br>
+        <label for="age"><strong>Age:</strong></label>
+        <input type="age" name="Age" placeholder="Enter your age.." class="a">
+        <br><br>
+        <label for="date of birth"><strong>Date of Birth:</strong></label>
+        <input type="date of birth" name="Date Of Birth" placeholder="Enter your Date of birth." required class="a">
+        <br><br>
+        <b>Choose your Gender:</b>
+        <input type="radio" id="male" value="Male" name="gender">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" value="Female" name="gender">
+        <label for="female">Female</label>
+        <br><br>
+        <b>Choose your Interests:</b>
+        <input type="checkbox" id="reading" value="Reading" name="Interests[]">
+        <label for="reading">Reading</label>
+        <input type="checkbox" id="sports" value="Sports" name="Interests[]">
+        <label for="sports">Sports</label>
+        <input type="checkbox" id="music" value="Music" name="Interests[]">
+        <label for="music">Music</label>
+        <br><br>
+        <label for="subject">Subject</label>
+        <select name="Subject" id="subject" class="a">
+            <option value="">select Subject</option>
+            <option value="Gender Enquiry">Gender Enquiry</option>
+            <option value="Feedback">Feedback</option>
+            <option value="Studying">Studying</option>
+            <option value="Other">Other</option>
+        </select>
+        <br><br>
+        <b>your Message:</b>
+        <br>
+        <textarea name="Message" id="message" placeholder="Write your Message...." class="a"></textarea>
+    
+    <a href="">
+        <button onclick="alert('Submitted successfully..Thank you.!')">submit</button>
+    </a>
+    </form>
+</body>
+</html>
